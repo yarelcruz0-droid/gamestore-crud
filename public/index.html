@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameStore CRUD NoSQL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎮 GameStore CRUD NoSQL</h1>
+    <p>Sistema de videojuegos conectado a MongoDB Atlas</p>
+  </header>
+
+  <main class="contenedor">
+
+    <section class="formulario">
+      <h2 id="tituloFormulario">Registrar Videojuego</h2>
+
+      <form id="formVideojuego">
+        <input type="hidden" id="id">
+
+        <input type="text" id="nombre" placeholder="Nombre del videojuego" required>
+        <input type="text" id="desarrollador" placeholder="Desarrollador" required>
+        <input type="text" id="genero" placeholder="Género" required>
+        <input type="text" id="plataforma" placeholder="Plataforma" required>
+        <input type="number" id="precio" placeholder="Precio" required>
+        <input type="number" id="anio" placeholder="Año de lanzamiento" required>
+        <input type="text" id="clasificacion" placeholder="Clasificación" required>
+        <input type="number" id="stock" placeholder="Stock" required>
+        <input type="text" id="imagen" placeholder="URL de imagen" required>
+        <textarea id="descripcion" placeholder="Descripción del videojuego" required></textarea>
+
+        <button type="submit" id="btnGuardar">Guardar videojuego</button>
+        <button type="button" id="btnCancelar">Cancelar edición</button>
+      </form>
+    </section>
+
+    <section class="busqueda">
+      <input type="text" id="buscar" placeholder="Buscar videojuego por nombre...">
+    </section>
+
+    <section>
+      <h2 class="subtitulo">Catálogo de Videojuegos</h2>
+      <div id="listaVideojuegos" class="grid"></div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

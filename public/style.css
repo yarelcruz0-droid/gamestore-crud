@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 35px 20px;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 42px;
+}
+
+header p {
+  color: #e0e7ff;
+}
+
+.contenedor {
+  width: 92%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 0;
+}
+
+.formulario {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.formulario h2,
+.subtitulo {
+  text-align: center;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+textarea {
+  height: 90px;
+  resize: none;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #7c3aed;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6d28d9;
+}
+
+#btnCancelar {
+  background: #64748b;
+  display: none;
+}
+
+.busqueda {
+  margin-bottom: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  background: #334155;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #c4b5fd;
+}
+
+.card p {
+  color: #e2e8f0;
+  font-size: 14px;
+}
+
+.precio {
+  font-size: 20px;
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.btnEditar {
+  background: #f59e0b;
+}
+
+.btnEliminar {
+  background: #dc2626;
+}
+
+.btnEditar:hover {
+  background: #d97706;
+}
+
+.btnEliminar:hover {
+  background: #b91c1c;
+}
