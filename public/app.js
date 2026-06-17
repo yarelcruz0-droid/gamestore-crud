@@ -1,4 +1,4 @@
-const API = "/videojuegos";
+const API = "https://gamestore-crud.onrender.com/videojuegos";
 
 const form = document.getElementById("formVideojuego");
 const lista = document.getElementById("listaVideojuegos");
